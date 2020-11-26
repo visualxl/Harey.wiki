@@ -1,0 +1,1 @@
+Add a Moving Average Oscillator as an entry criteria.
